@@ -132,39 +132,43 @@
   <main class="container">
     <span class="badge">CLOUDSTACK • HEX STACKING ARCADE</span>
     <h1>Privacy Policy</h1>
-    <p class="updated"><strong>Effective Date:</strong> November 25, 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> November 25, 2026</p>
+    <p class="updated"><strong>Effective Date:</strong> November 25, 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> December 3, 2026</p>
 
     <p>
-      Welcome to <strong>CloudStack</strong> ("the Game", "we", "our", or "us"). We respect your privacy and are committed to keeping your gaming experience safe, transparent, and enjoyable. This Privacy Policy explains what information the Game stores and how it is used.
+      Welcome to <strong>CloudStack</strong> ("the Game", "we", "our", or "us"). We respect your privacy and are committed to keeping your gaming experience safe, transparent, and enjoyable. This Privacy Policy explains what information the Game collects, uses, or shares through third-party SDKs.
     </p>
 
     <div class="highlight-box">
-      <strong>Quick Summary:</strong> CloudStack does <strong>not</strong> collect personal identity details (such as real name, phone number, email address, contacts, photos, or GPS location). Your avatar (DP), game settings, and level progress are stored locally on your device.
+      <strong>Quick Summary:</strong> CloudStack does <strong>not</strong> ask for your real name, email address, phone number, contacts, photos, or precise GPS location. Your avatar (DP), game settings, and level progress are stored locally on your device. Global leaderboard stats use your chosen in-game Nickname (or Guest ID), and third-party services (Google AdMob &amp; Firebase Cloud Messaging) handle ads and daily Top-3 rank alerts.
     </div>
 
-    <h2>1. Information We Store</h2>
+    <h2>1. Information We Store &amp; Collect</h2>
     <ul>
-      <li><strong>Player Nickname / Game ID &amp; High Score:</strong> When you create an in-game nickname (or play as a Guest) and complete levels, your chosen Game ID and highest score may be submitted to our global leaderboard service so your rank can be displayed inside the 3D Hexagon Rank Tower.</li>
+      <li><strong>Player Nickname / Guest ID &amp; Gameplay Stats:</strong> Your chosen in-game Nickname (or Guest ID), High Score, Perfect Hexagon Count, Weighted Placement Accuracy, and record timestamp are transmitted over HTTPS and stored in our leaderboard backend (Google Sheets / Google Apps Script) to power the global Top-3 chart, 3D Hexagon Rank Tower, and Live Challenge mode.</li>
       <li><strong>Local Device Storage (localStorage):</strong> Your selected Avatar (DP emoji/icon), unlocked levels, best scores, audio/vibration preferences, and gameplay statistics are saved locally on your device.</li>
+      <li><strong>Advertising &amp; App Performance Data (Google AdMob):</strong> The Game integrates Google Mobile Ads (AdMob) to display banner, interstitial, and rewarded video ads. AdMob may automatically collect and process your Android Advertising ID (`AD_ID`), approximate IP-based location, ad interactions, crash logs, and performance diagnostics.</li>
+      <li><strong>Push Notifications (Firebase Cloud Messaging):</strong> If you grant notification permission, the Game uses Firebase Cloud Messaging (FCM) and a device push token / topic subscription (<code>hexago_champions</code>) to send Daily Top-3 leaderboard updates.</li>
     </ul>
 
-    <h2>2. How We Use Your Information</h2>
+    <h2>2. How We Use Information</h2>
     <ul>
       <li>To save your game progress, unlocked levels (Levels 1–12 and Infinity Mode), and personal best score across sessions.</li>
-      <li>To display your Game ID, chosen Avatar (DP), and rank position in the in-game 3D Hexagon Leaderboard &amp; Live Challenge mode.</li>
-      <li>To remember your audio, haptic vibration, reduced motion, and graphics quality preferences.</li>
+      <li>To calculate fair skill-based rankings and display your Nickname, Avatar (DP), and rank position in the in-game 3D Hexagon Leaderboard &amp; Live Challenge mode.</li>
+      <li>To deliver banner, interstitial, and optional "Watch Ad to Continue" rewarded ads via Google AdMob, prevent ad fraud, and monitor app stability.</li>
+      <li>To send optional Daily Top-3 champion notifications via Firebase Cloud Messaging.</li>
     </ul>
 
     <h2>3. Data Reset &amp; User Control</h2>
     <p>
-      You have full control over your data at any time. Inside the Game, open <strong>Settings &rarr; Reset Game</strong> and confirm to immediately erase your saved Game ID, Avatar (DP), best scores, unlocked levels, and local statistics from your device.
+      You have full control over your data at any time. Inside the Game, open <strong>Settings &rarr; Reset Game</strong> and confirm to immediately erase your saved Game ID, Avatar (DP), best scores, unlocked levels, and local statistics from your device, as well as request removal of your player record from the active leaderboard. You can also manage or reset your Advertising ID and notification permissions anytime in your Android device settings.
     </p>
 
-    <h2>4. Permissions &amp; Third-Party Sharing</h2>
+    <h2>4. Permissions &amp; Third-Party Services</h2>
     <ul>
-      <li>We do <strong>not</strong> sell, trade, or rent any player data to third parties.</li>
-      <li>The Game only uses standard internet access to fetch and update leaderboard scores and load this Privacy Policy page inside the in-game web preview.</li>
-      <li>The Game does not request access to your camera, microphone, contacts, or precise location.</li>
+      <li>We do <strong>not</strong> sell, trade, or rent any personal identity details to third parties.</li>
+      <li>Data transmitted between the Game, Google Sheets leaderboard services, Google AdMob, and Firebase Cloud Messaging is encrypted in transit via HTTPS/TLS.</li>
+      <li>Third-party service privacy policies apply to their respective SDKs: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy &amp; Terms (AdMob &amp; Firebase)</a>.</li>
+      <li>The Game does not request access to your camera, microphone, contacts, or precise GPS location.</li>
     </ul>
 
     <h2>5. Children's Privacy</h2>
@@ -179,7 +183,8 @@
 
     <h2>7. Contact Us</h2>
     <p>
-      If you have any questions or suggestions regarding this Privacy Policy or CloudStack, please reach out through our official developer support page or repository.<br>Contact Us : ghdeveloper001@gmail.com
+      If you have any questions or suggestions regarding this Privacy Policy or CloudStack, please reach out through our official developer support page or repository.<br> <b>Contact Us : ghdeveloper001@gmail.com
+</b>
     </p>
 
     <div class="footer">
